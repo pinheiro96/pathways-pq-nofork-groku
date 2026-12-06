@@ -1,0 +1,144 @@
+{
+  "bitcoind_version": "/Satoshi:32.1.0/",
+  "nums_x": "50929b74c1a04954b78b4b6035e97a5e078a5a0f28ec96d547bfee9ace803ac0",
+  "demo1_census": [
+    {
+      "type": "P2PKH (fresh)",
+      "funding_txid": "b82eff553ab3ca21921be1781e303c0289b11a4ef778049578d38b2f80a6e30e",
+      "vout": 0,
+      "scriptPubKey": "76a9146267ab567213ed943193c80d7441aceb869f9b5688ac",
+      "committed_bytes": 20,
+      "is_secp256k1_point_at_rest": false,
+      "note": "20-byte HASH160: no public key on chain until first spend"
+    },
+    {
+      "type": "P2WPKH (fresh)",
+      "funding_txid": "6383ad359741456eef548799d3aa478c3f5c6ca959b22c43754eed823f7ee719",
+      "vout": 1,
+      "scriptPubKey": "001443da9e00655fc9f33f9184bf09160ce7cf559bff",
+      "committed_bytes": 20,
+      "is_secp256k1_point_at_rest": false,
+      "note": "20-byte HASH160: no public key on chain until first spend"
+    },
+    {
+      "type": "P2TR key-path (Core default)",
+      "funding_txid": "83bb198493863ae033541caa79ddd0c2b7fbac11350a41cf59658618e2c13646",
+      "vout": 1,
+      "scriptPubKey": "5120a8671221560e1183a2314f7414bde6cfc342d182bb0e4919a753baf3b7b8fbf3",
+      "committed_bytes": 32,
+      "is_secp256k1_point_at_rest": true,
+      "note": "32-byte x-only output key is a curve point: Shor target while unspent"
+    },
+    {
+      "type": "P2TR NUMS script-path-only",
+      "funding_txid": "b87c35693bf6bca2c8ab4f041e6a8b98183a64add8419b802c9aa89bea8cbbcc",
+      "vout": 1,
+      "scriptPubKey": "5120be835a13e8d8a9a958968f58edd3c4f6fce6e821f55eb6ffcdaa264741c3a8d3",
+      "committed_bytes": 32,
+      "is_secp256k1_point_at_rest": true,
+      "note": "32-byte x-only output key is a curve point: Shor target while unspent"
+    }
+  ],
+  "demo2_reuse": {
+    "spend": {
+      "txid": "1081b9fc8ab7b4a712dc8dd66373365b994486b99f0e3449035ff40f4006feb7",
+      "vsize": 110,
+      "weight": 437,
+      "hex": "020000000001014ac4679983a480b577156f6e2ec7fda0bbcc0d6eb0ff6d94eaa93a8cc85941170000000000fdffffff0168bf0000000000001600142e19ff266b1618714fd50da51ceb01de5724f23102473044022022b6a8cef9c50c4f93e8f3e574a0ee3cf1224cedfd21b02a7c49293d3f05d5fa022051d9acc2cc72f3d775cb98e25fd875a8cb82064b6da5169c8ffe6cf15cefe039012102330244c6faa935ef8ec616c8c219e6425101f2a257bc6fe48c4094316a2f6d6b00000000",
+      "witness": [
+        "3044022022b6a8cef9c50c4f93e8f3e574a0ee3cf1224cedfd21b02a7c49293d3f05d5fa022051d9acc2cc72f3d775cb98e25fd875a8cb82064b6da5169c8ffe6cf15cefe03901",
+        "02330244c6faa935ef8ec616c8c219e6425101f2a257bc6fe48c4094316a2f6d6b"
+      ]
+    },
+    "revealed_pubkey": "02330244c6faa935ef8ec616c8c219e6425101f2a257bc6fe48c4094316a2f6d6b",
+    "hash160_of_revealed_pubkey": "43da9e00655fc9f33f9184bf09160ce7cf559bff",
+    "remaining_utxo": "3ddcbe8b35f2c1abf69792f8f0e65d7998f7c8b7d2fde95d08e08649ab29c04d:1",
+    "remaining_utxo_script": "001443da9e00655fc9f33f9184bf09160ce7cf559bff",
+    "remaining_utxo_now_exposed": true
+  },
+  "demo3_pure_hashlock": {
+    "witness_script": "a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab88087",
+    "funding": "2d420011b566607bd030d7b3c7e4ab8375403320a7c8a38017598b0a9b6d6505:0",
+    "honest": {
+      "txid": "1be6e0e00288b68de775a812e203d41f94b7f8efe81116a158ae2b84a3bb2f6c",
+      "vsize": 100,
+      "weight": 400,
+      "hex": "0200000000010105656d9b0a8b591780a3c8a72033407583abe4c7b3d730d07b6066b51100422d0000000000fdffffff01b8820100000000001600142e19ff266b1618714fd50da51ceb01de5724f231022048043a7fea275b2e43dd46aad2ff289e16e691dbc180a7e19bc5a4ac0e740fa923a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab8808700000000",
+      "witness": [
+        "48043a7fea275b2e43dd46aad2ff289e16e691dbc180a7e19bc5a4ac0e740fa9",
+        "a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab88087"
+      ]
+    },
+    "replacement_by_observer": {
+      "txid": "1fa027f2bd1068e87fa687d8c49e423667c8f1c002d685c0e40b149c1b85b3b7",
+      "vsize": 100,
+      "weight": 400,
+      "hex": "0200000000010105656d9b0a8b591780a3c8a72033407583abe4c7b3d730d07b6066b51100422d0000000000fdffffff01e87a01000000000016001473f1ae1b5fae2b485e99057cbc4718514795e1b6022048043a7fea275b2e43dd46aad2ff289e16e691dbc180a7e19bc5a4ac0e740fa923a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab8808700000000",
+      "witness": [
+        "48043a7fea275b2e43dd46aad2ff289e16e691dbc180a7e19bc5a4ac0e740fa9",
+        "a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab88087"
+      ]
+    },
+    "replacement_accepted": true,
+    "replacement_result": "1fa027f2bd1068e87fa687d8c49e423667c8f1c002d685c0e40b149c1b85b3b7",
+    "confirmed_winner": "observer"
+  },
+  "demo4_hash_plus_key": {
+    "witness_script": "a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab8808821033cda5eceb60331ae8416db02567707044b3755dd094b6e2d6411d1115d5500caac",
+    "funding": "e84367518784b7911d87d41ded85730764cd4e65fe997bc231af4e539d85e720:1",
+    "honest": {
+      "txid": "90081da0fff84bbc3bc92881465d6dcb4490a825ec42564ae81c50026ad4cd58",
+      "vsize": 127,
+      "weight": 507,
+      "hex": "0200000000010120e7859d534eaf31c27b99fe654ecd64077385ed1dd4871d91b78487516743e80100000000fdffffff01b8820100000000001600142e19ff266b1618714fd50da51ceb01de5724f23103473044022073af00350e5f256f7fb23640c333087bcd3fa6b5adaea4ec818efa11a2f61e6202207db3e2d24f4ab9facc5d065832c40d28560c8e59223069995068241e34765c3b012048043a7fea275b2e43dd46aad2ff289e16e691dbc180a7e19bc5a4ac0e740fa946a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab8808821033cda5eceb60331ae8416db02567707044b3755dd094b6e2d6411d1115d5500caac00000000",
+      "witness": [
+        "3044022073af00350e5f256f7fb23640c333087bcd3fa6b5adaea4ec818efa11a2f61e6202207db3e2d24f4ab9facc5d065832c40d28560c8e59223069995068241e34765c3b01",
+        "48043a7fea275b2e43dd46aad2ff289e16e691dbc180a7e19bc5a4ac0e740fa9",
+        "a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab8808821033cda5eceb60331ae8416db02567707044b3755dd094b6e2d6411d1115d5500caac"
+      ]
+    },
+    "classical_observer_accepted": false,
+    "classical_observer_result": "error code: -26\nerror message:\nmempool-script-verify-flag-failed (Signature must be zero for failed CHECK(MULTI)SIG operation), input 0 of 945c46efcda07d1b1a7641336dda0fc7ef615aa5709dae0b798db2389c3a206e (wtxid 95dbd3fe85fec965a8f9d973345d8e289a58a45439d095083e884813e2804706), spending e84367518784b7911d87d41ded85730764cd4e65fe997bc231af4e539d85e720:1",
+    "simulated_crqc_replacement": {
+      "txid": "945c46efcda07d1b1a7641336dda0fc7ef615aa5709dae0b798db2389c3a206e",
+      "vsize": 127,
+      "weight": 507,
+      "hex": "0200000000010120e7859d534eaf31c27b99fe654ecd64077385ed1dd4871d91b78487516743e80100000000fdffffff01e87a01000000000016001473f1ae1b5fae2b485e99057cbc4718514795e1b60347304402202152c1a191dcb997146d0695712b78b950f917380765e336936a8fb6310ebdf8022020d5b02912b2271dc07754ec4ef0480cfd00e4193a0454aab9ab04eb7502b58c012048043a7fea275b2e43dd46aad2ff289e16e691dbc180a7e19bc5a4ac0e740fa946a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab8808821033cda5eceb60331ae8416db02567707044b3755dd094b6e2d6411d1115d5500caac00000000",
+      "witness": [
+        "304402202152c1a191dcb997146d0695712b78b950f917380765e336936a8fb6310ebdf8022020d5b02912b2271dc07754ec4ef0480cfd00e4193a0454aab9ab04eb7502b58c01",
+        "48043a7fea275b2e43dd46aad2ff289e16e691dbc180a7e19bc5a4ac0e740fa9",
+        "a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab8808821033cda5eceb60331ae8416db02567707044b3755dd094b6e2d6411d1115d5500caac"
+      ]
+    },
+    "simulated_crqc_accepted": true,
+    "simulated_crqc_result": "945c46efcda07d1b1a7641336dda0fc7ef615aa5709dae0b798db2389c3a206e"
+  },
+  "demo5_taproot_nums_scriptpath": {
+    "leaf1_pkA": "202937ecb62a00519d8b9ed368a3e959cfbc8eff21a222619e7c7698b372e4f623ac",
+    "leaf2_sha256_pkB": "a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab88088203cda5eceb60331ae8416db02567707044b3755dd094b6e2d6411d1115d5500caac",
+    "merkle_root": "5f9d885e17efdc6fee3411db2bd63cb6ff1d8db48d5fd806f1c01747d002a912",
+    "output_key_Q": "be835a13e8d8a9a958968f58edd3c4f6fce6e821f55eb6ffcdaa264741c3a8d3",
+    "Q_is_curve_point": true,
+    "control_block": "c050929b74c1a04954b78b4b6035e97a5e078a5a0f28ec96d547bfee9ace803ac04b35b04c35ce4fb52bc5d662ba8d944ab67b5f72b9d27557e3ceeb8e4f94767c",
+    "spend": {
+      "txid": "d20ba8e3eceea1560b284849f04948efa5423ee891f3fca8c91fb42456bebbe3",
+      "vsize": 142,
+      "weight": 565,
+      "hex": "02000000000101ccbb8cea9ba89a2c809b41d8ad643a18988b6a1e044fabc8a2bcf63b69357cb80100000000fdffffff01b8820100000000001600142e19ff266b1618714fd50da51ceb01de5724f2310440057b99bc004ab4f2928d4d3d2e213afb46fda9c17b92f247fcaaa24ee1bca400292996fbde4616c15f2938801069da3cdf2031945be7432f7844c6fe4c8143342048043a7fea275b2e43dd46aad2ff289e16e691dbc180a7e19bc5a4ac0e740fa945a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab88088203cda5eceb60331ae8416db02567707044b3755dd094b6e2d6411d1115d5500caac41c050929b74c1a04954b78b4b6035e97a5e078a5a0f28ec96d547bfee9ace803ac04b35b04c35ce4fb52bc5d662ba8d944ab67b5f72b9d27557e3ceeb8e4f94767c00000000",
+      "witness": [
+        "057b99bc004ab4f2928d4d3d2e213afb46fda9c17b92f247fcaaa24ee1bca400292996fbde4616c15f2938801069da3cdf2031945be7432f7844c6fe4c814334",
+        "48043a7fea275b2e43dd46aad2ff289e16e691dbc180a7e19bc5a4ac0e740fa9",
+        "a820afeffa1302418f3d7c9772d34f9f16af9015891817c1e6dc7d904e3b525ab88088203cda5eceb60331ae8416db02567707044b3755dd094b6e2d6411d1115d5500caac",
+        "c050929b74c1a04954b78b4b6035e97a5e078a5a0f28ec96d547bfee9ace803ac04b35b04c35ce4fb52bc5d662ba8d944ab67b5f72b9d27557e3ceeb8e4f94767c"
+      ]
+    },
+    "note": "Spend reveals NUMS internal key, leaf2 and the preimage; leaf1 stays hidden (only its hash). Q itself was a curve point the whole time."
+  },
+  "demo6_window": {
+    "P(not yet confirmed after 9 min | next-block inclusion)": 0.4066,
+    "P(not yet confirmed after 12 min | next-block inclusion)": 0.3012,
+    "P(not yet confirmed after 18 min | next-block inclusion)": 0.1653,
+    "P(not yet confirmed after 23 min | next-block inclusion)": 0.1003
+  },
+  "final_height": 113
+}
