@@ -1,0 +1,7 @@
+scheme                                   vB x baseline capacity % raw sig ratio
+P2TR key-path Schnorr (baseline)      154.0       1.00      100.0           1.0
+ML-DSA-44                            1073.8       6.97       14.3          37.8
+SLH-DSA-SHA2-128s                    2111.8      13.71        7.3         122.8
+SHRINCS stateful (first sig)          288.8       1.88       53.3           8.6
+SHRINCS stateful (max depth)         1306.5       8.48       11.8          72.2
+SHRINCS stateless                    1596.0      10.36        9.6          90.3
